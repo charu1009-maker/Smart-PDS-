@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<title>PDS Token Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>PDS Token Generation System</h2>
+
+<br>
+
+<div id="messageBox" class="message-box"></div>
+
+<button onclick="generateTokens()">Generate Tokens</button>
+<button onclick="sendAiReminders()">Send Reminders</button>
+
+<div class="stats-container">
+  <div class="stat-card">
+    <p>Total Generated</p>
+    <h3 id="totalTokens">0</h3>
+  </div>
+  <div class="stat-card">
+    <p>Pending</p>
+    <h3 id="pendingTokens">0</h3>
+  </div>
+  <div class="stat-card">
+    <p>Used</p>
+    <h3 id="usedTokens">0</h3>
+  </div>
+  <div class="stat-card">
+    <p>Expired</p>
+    <h3 id="expiredTokens">0</h3>
+  </div>
+</div>
+
+<div class="insights-panel">
+  <h3>Insights</h3>
+  <p id="aiRecommendation">Generate tokens to view insights.</p>
+  <div id="aiAlerts"></div>
+</div>
+
+<br><br>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Ration Card</th>
+<th>Token No</th>
+<th>Status</th>
+<th>Slot Time</th>
+<th>Mobile</th>
+<th>QR Code</th>
+<th>Scan URL</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tokenTableBody"></tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
